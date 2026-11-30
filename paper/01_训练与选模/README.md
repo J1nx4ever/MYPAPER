@@ -14,3 +14,5 @@
 - [五日程传播深度对照](../02_消融实验/README.md)沿用 s01–s03，并以全新运行完成 s04/s05 的 Full 和一层模型。
 - [步数对齐的整班回报训练](../03_对比实验/方法与实现/reinforce_comparison_001/ppo_steps_matched_001/README.md)逐批匹配 Full s02 的 Actor Adam 步数，共 23,612 步。
 - [B 图热启动与选模](../04_泛化与鲁棒性/封存摘要/variable_topology_training_001/frozen_policy_trial_001/b_finetune_001/finetune_report.md)收录另外 128 班训练、4 次更新、独立验证和 B50 复测。
+
+分窗投影消融的三个新训练日程每组 1,024 班、32 次更新。每批采样成功率、成本与优化器步数已同对应历史 Full 汇总为 192 行。[六组训练曲线数据](../08_论文写作数据/投影消融_训练曲线.csv) · [固定 u32 的闭环结果](../02_消融实验/README.md#显式分窗投影的闭环对照)

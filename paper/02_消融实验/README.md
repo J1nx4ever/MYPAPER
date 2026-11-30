@@ -14,3 +14,13 @@
 - [五对训练日程的结果与区间](封存摘要/gat_weak_ablation_001/seed_extension_001/statistics_001/report_zh.md)
 - [五个 Full 的标称百槽配对](封存摘要/gat_weak_ablation_001/seed_extension_001/statistics_001/full_nominal_wilcoxon.md)
 - [新训练与固定评测的代码和协议](方法与实现/gat_weak_ablation_001/seed_extension_001/README.md)
+
+## 显式分窗投影的闭环对照
+
+M27–M30 已完成并封存。在 s01–s03 的每个日程上，仅将 Actor 和 Critic 的 40 项显式分窗预测输入置零，保留两层业务图、有序 FIFO 和其余承诺特征，分别从头采样 1,024 班并做 32 次 PPO 更新。固定 u32 后七工况各配对 100 班。新增 2,100 个独评班，Full 侧复用 2,100 个历史评测班。
+
+五个共同留出中，去投影的品位 RMSE 在三个日程都上升，平均差 +0.1738 品位百分点（按日程的近似 95% t 区间 [0.0138, 0.3337]）。越界窗从 13/6,000 增至 258/6,000，联合达标从 1,486/1,500 下降至 1,230/1,500。两项率差的日程区间均跨零。
+
+- [可直接写论文的主表、区间与复算](../08_论文写作数据/README.md)
+- [三日程封存结果和标称、品位换位分项](封存摘要/delayed_realization_001/projection_ablation_001/three_seeds_001/reporting_001/results.md)
+- [实验方案与归一化核验](方法与实现/delayed_realization_001/projection_ablation_001/three_seeds_001/README.md)

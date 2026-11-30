@@ -30,6 +30,8 @@ CATEGORIES = (TRAIN, ABLATION, COMPARE, ROBUST, MECHANISM, COMMON)
 MAP_FILE = AUDIT / "file_map.tsv.gz"
 REFS = AUDIT / "原位置索引.tsv"
 NOV24_ARCHIVE = REPORTS / "paper_review_20261124/stage1_evidence_001/paper_snapshot_20261124.zip"
+PROJECTION_ARCHIVE = REPORTS / "paper_review_20261130_001/paper_snapshot_before_projection.zip"
+PROJECTION = Path("delayed_realization_001/projection_ablation_001")
 CODE_SUFFIX = {".py", ".java", ".proto", ".sh"}
 CODE_MAX = 512 * 1024
 SUMMARY_MAX = 192 * 1024
@@ -72,13 +74,18 @@ def topic_group(name):
 def run_group(name):
     if name.startswith(("bg128-baseline-", "bg128-dispatch-", "bg128-or-", "bg128-gat1-s01-u32-grade-", "bg128-reinforce-")):
         return COMPARE
-    if name.startswith(("bg128-ablation-", "bg128-gat-weak-", "bg128-gat1-replication-", "bg128-gat-depth-")):
+    if name.startswith(("bg128-ablation-", "bg128-gat-weak-", "bg128-gat1-replication-", "bg128-gat-depth-",
+                        "bg128-full-no-window-projection-")):
         return ABLATION
     if name.startswith(("bg128-fleet-", "bg128-full-s02-u32-fleet", "bg128-u32-generalization-", "site-layout-")):
         return ROBUST
     if name.startswith(("bg128-first-window-", "bg128-u13-discovery", "bg128-synthetic-", "west-pit-", "topology-simulation-")):
         return MECHANISM
     return TRAIN
+
+
+def path_group(relative):
+    return ABLATION if relative.is_relative_to(PROJECTION) else topic_group(relative.parts[0])
 
 
 def is_code(path):
@@ -117,7 +124,7 @@ def classify(evidence_files):
     for root, kind in ((PLANS, "方法与实现"), (REPORTS, "封存摘要")):
         for src in walker(root):
             rel = src.relative_to(root)
-            group = topic_group(rel.parts[0])
+            group = path_group(rel)
             size = src.stat().st_size
             name = src.name
             if root == PLANS and rel.parts[0] == "variable_topology_training_001" and name in {
@@ -147,7 +154,7 @@ def classify(evidence_files):
                 for name in dirs:
                     if name.startswith("prepared_"):
                         src = Path(current) / name
-                        reference(src, topic_group(src.relative_to(root).parts[0]), "冻结启动包；配置、清单与 Java 身份按原位置保存。")
+                        reference(src, path_group(src.relative_to(root)), "冻结启动包；配置、清单与 Java 身份按原位置保存。")
                 dirs[:] = [n for n in dirs if n not in SKIP_DIRS and not n.startswith(("prepared_", "archive_"))]
 
     for src in (PROJ / "runs").iterdir():
@@ -252,16 +259,16 @@ def classify(evidence_files):
                 rel = src.relative_to(REPORTS)
                 if ("stage1_evidence_001" not in rel.parts and src.stat().st_size <= 256 * 1024
                         and "preflight" not in src.name and "preparation" not in src.name):
-                    add(src, topic_group(rel.parts[0]), "封存摘要", rel)
+                    add(src, path_group(rel), "封存摘要", rel)
             elif src.is_relative_to(PROJ / "runs") and src.parent.parent == PROJ / "runs" and src.name == "suite_complete.json" and src.stat().st_size <= 64 * 1024:
                 add(src, run_group(src.parent.name), "活动完成回执", src.relative_to(PROJ / "runs"))
             if src not in copies and src not in refs:
                 if src.is_relative_to(PROJ / "runs"):
                     group = run_group(src.relative_to(PROJ / "runs").parts[0])
                 elif src.is_relative_to(REPORTS):
-                    group = topic_group(src.relative_to(REPORTS).parts[0])
+                    group = path_group(src.relative_to(REPORTS))
                 elif src.is_relative_to(PLANS):
-                    group = topic_group(src.relative_to(PLANS).parts[0])
+                    group = path_group(src.relative_to(PLANS))
                 else:
                     group = MECHANISM if "interpretability_eval" in src.parts else COMMON
                 reference(src, group, "阶段一总表直接引用的原件；记录定位，内容保留在源目录。")
@@ -287,10 +294,10 @@ def classify(evidence_files):
         size = src.stat().st_size
         if src.is_relative_to(PLANS):
             rel, kind = src.relative_to(PLANS), "方法与实现"
-            group = topic_group(rel.parts[0])
+            group = path_group(rel)
         elif src.is_relative_to(REPORTS):
             rel, kind = src.relative_to(REPORTS), "封存摘要"
-            group = topic_group(rel.parts[0])
+            group = path_group(rel)
         elif src.is_relative_to(PROJ / "runs"):
             rel = src.relative_to(PROJ / "runs")
             group = run_group(rel.parts[0])
@@ -329,10 +336,14 @@ def save_map(entries):
 
 
 def archived_previous_version(src, dest):
-    if src not in {PLANS / "README.md", PLANS / "fleet_outage_resilience_001/README.md"}:
+    if src == PLANS / "delayed_realization_001/README.md":
+        archive_path = PROJECTION_ARCHIVE
+    elif src in {PLANS / "README.md", PLANS / "fleet_outage_resilience_001/README.md"}:
+        archive_path = NOV24_ARCHIVE
+    else:
         return False
     member = str(dest.relative_to(ROOT))
-    with ZipFile(NOV24_ARCHIVE) as archive:
+    with ZipFile(archive_path) as archive:
         with gzip.open(io.BytesIO(archive.read("paper/07_归档核验/file_map.tsv.gz")), "rt",
                        encoding="utf-8", newline="") as old:
             entry = next((row for row in csv.DictReader(old, delimiter="\t")

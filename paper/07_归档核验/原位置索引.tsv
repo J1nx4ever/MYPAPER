@@ -18,6 +18,8 @@ category	source	reason
 03_对比实验	experiments/lagrangian_ppo_v1/change_plans/token_attention_001/business_graph_summary_009/baseline_comparison_001/paired_v2_100_001/prepared_001	冻结启动包；配置、清单与 Java 身份按原位置保存。
 03_对比实验	experiments/lagrangian_ppo_v1/change_plans/token_attention_001/business_graph_summary_009/baseline_comparison_001/prepared_001	冻结启动包；配置、清单与 Java 身份按原位置保存。
 01_训练与选模	experiments/lagrangian_ppo_v1/change_plans/token_attention_001/business_graph_summary_009/checkpoint_evaluation_001/prepared_001	冻结启动包；配置、清单与 Java 身份按原位置保存。
+02_消融实验	experiments/lagrangian_ppo_v1/change_plans/token_attention_001/business_graph_summary_009/delayed_realization_001/projection_ablation_001/prepared_001	冻结启动包；配置、清单与 Java 身份按原位置保存。
+02_消融实验	experiments/lagrangian_ppo_v1/change_plans/token_attention_001/business_graph_summary_009/delayed_realization_001/projection_ablation_001/three_seeds_001/prepared_001	冻结启动包；配置、清单与 Java 身份按原位置保存。
 05_机制与仿真核验	experiments/lagrangian_ppo_v1/change_plans/token_attention_001/business_graph_summary_009/first_window_action_001/discovery_3e4_001/prepared_001	冻结启动包；配置、清单与 Java 身份按原位置保存。
 05_机制与仿真核验	experiments/lagrangian_ppo_v1/change_plans/token_attention_001/business_graph_summary_009/first_window_action_001/prepared_001	冻结启动包；配置、清单与 Java 身份按原位置保存。
 05_机制与仿真核验	experiments/lagrangian_ppo_v1/change_plans/token_attention_001/business_graph_summary_009/first_window_action_001/prepared_002	冻结启动包；配置、清单与 Java 身份按原位置保存。
@@ -104,6 +106,9 @@ category	source	reason
 01_训练与选模	experiments/lagrangian_ppo_v1/reports/token_attention_001/business_graph_summary_009/checkpoint_evaluation_001/launch_audit.json	原封存结果、核验或准备记录；保留原位置，可从总表或源报告定位。
 01_训练与选模	experiments/lagrangian_ppo_v1/reports/token_attention_001/business_graph_summary_009/checkpoint_evaluation_001/preparation_verification.json	原封存结果、核验或准备记录；保留原位置，可从总表或源报告定位。
 05_机制与仿真核验	experiments/lagrangian_ppo_v1/reports/token_attention_001/business_graph_summary_009/delayed_realization_001/frozen_fifo_probe.json	总表对应原件（含逐班明细、逐状态输出或活动账本）；按路径查阅。
+02_消融实验	experiments/lagrangian_ppo_v1/reports/token_attention_001/business_graph_summary_009/delayed_realization_001/projection_ablation_001/projection-s01/paired_evaluation.json	总表对应原件（含逐班明细、逐状态输出或活动账本）；按路径查阅。
+02_消融实验	experiments/lagrangian_ppo_v1/reports/token_attention_001/business_graph_summary_009/delayed_realization_001/projection_ablation_001/three_seeds_001/projection-s02/paired_evaluation.json	总表对应原件（含逐班明细、逐状态输出或活动账本）；按路径查阅。
+02_消融实验	experiments/lagrangian_ppo_v1/reports/token_attention_001/business_graph_summary_009/delayed_realization_001/projection_ablation_001/three_seeds_001/projection-s03/paired_evaluation.json	总表对应原件（含逐班明细、逐状态输出或活动账本）；按路径查阅。
 05_机制与仿真核验	experiments/lagrangian_ppo_v1/reports/token_attention_001/business_graph_summary_009/encoder_snapshot_001/summary.json	原封存结果、核验或准备记录；保留原位置，可从总表或源报告定位。
 05_机制与仿真核验	experiments/lagrangian_ppo_v1/reports/token_attention_001/business_graph_summary_009/encoder_snapshot_001/validation.json	原封存结果、核验或准备记录；保留原位置，可从总表或源报告定位。
 05_机制与仿真核验	experiments/lagrangian_ppo_v1/reports/token_attention_001/business_graph_summary_009/engineering_001/validation.json	原封存结果、核验或准备记录；保留原位置，可从总表或源报告定位。
@@ -182,6 +187,7 @@ category	source	reason
 03_对比实验	experiments/lagrangian_ppo_v1/runs/bg128-baseline-v2-paired100-20261122-001	原始运行目录（未递归读取）；完成、开发、恢复或中断状态以证据总表为准。
 01_训练与选模	experiments/lagrangian_ppo_v1/runs/bg128-continuous-mixed-20261119-001	原始运行目录（未递归读取）；完成、开发、恢复或中断状态以证据总表为准。
 01_训练与选模	experiments/lagrangian_ppo_v1/runs/bg128-continuous-mixed-20261119-001/arms/s01_BG128/updates/0001/intent.json	阶段一总表直接引用的原件；记录定位，内容保留在源目录。
+01_训练与选模	experiments/lagrangian_ppo_v1/runs/bg128-continuous-mixed-20261119-001/arms/s01_BG128/updates/0032/checkpoint.pt	总表对应原件（含逐班明细、逐状态输出或活动账本）；按路径查阅。
 01_训练与选模	experiments/lagrangian_ppo_v1/runs/bg128-continuous-mixed-20261119-001/evaluation/grade_swap/new/evaluation_complete.json	阶段一总表直接引用的原件；记录定位，内容保留在源目录。
 01_训练与选模	experiments/lagrangian_ppo_v1/runs/bg128-continuous-mixed-20261119-001/evaluation/grade_swap/old/evaluation_complete.json	阶段一总表直接引用的原件；记录定位，内容保留在源目录。
 01_训练与选模	experiments/lagrangian_ppo_v1/runs/bg128-continuous-mixed-20261119-001/evaluation/held_order_1/new/evaluation_complete.json	阶段一总表直接引用的原件；记录定位，内容保留在源目录。
@@ -198,6 +204,7 @@ category	source	reason
 01_训练与选模	experiments/lagrangian_ppo_v1/runs/bg128-continuous-mixed-20261119-001/evaluation/waste_swap/old/evaluation_complete.json	阶段一总表直接引用的原件；记录定位，内容保留在源目录。
 01_训练与选模	experiments/lagrangian_ppo_v1/runs/bg128-continuous-mixed-20261119-001_materials	原始物料目录（未递归读取）。
 01_训练与选模	experiments/lagrangian_ppo_v1/runs/bg128-continuous-mixed-20261120-s02	原始运行目录（未递归读取）；完成、开发、恢复或中断状态以证据总表为准。
+01_训练与选模	experiments/lagrangian_ppo_v1/runs/bg128-continuous-mixed-20261120-s02/arms/s01_BG128/updates/0032/checkpoint.pt	总表对应原件（含逐班明细、逐状态输出或活动账本）；按路径查阅。
 01_训练与选模	experiments/lagrangian_ppo_v1/runs/bg128-continuous-mixed-20261120-s02/evaluation/grade_swap/new/evaluation_complete.json	阶段一总表直接引用的原件；记录定位，内容保留在源目录。
 01_训练与选模	experiments/lagrangian_ppo_v1/runs/bg128-continuous-mixed-20261120-s02/evaluation/held_order_1/new/evaluation_complete.json	阶段一总表直接引用的原件；记录定位，内容保留在源目录。
 01_训练与选模	experiments/lagrangian_ppo_v1/runs/bg128-continuous-mixed-20261120-s02/evaluation/held_order_2/new/evaluation_complete.json	阶段一总表直接引用的原件；记录定位，内容保留在源目录。
@@ -208,6 +215,7 @@ category	source	reason
 01_训练与选模	experiments/lagrangian_ppo_v1/runs/bg128-continuous-mixed-20261120-s02/evaluation/waste_swap/new/evaluation_complete.json	阶段一总表直接引用的原件；记录定位，内容保留在源目录。
 01_训练与选模	experiments/lagrangian_ppo_v1/runs/bg128-continuous-mixed-20261120-s02_materials	原始物料目录（未递归读取）。
 01_训练与选模	experiments/lagrangian_ppo_v1/runs/bg128-continuous-mixed-20261120-s03	原始运行目录（未递归读取）；完成、开发、恢复或中断状态以证据总表为准。
+01_训练与选模	experiments/lagrangian_ppo_v1/runs/bg128-continuous-mixed-20261120-s03/arms/s01_BG128/updates/0032/checkpoint.pt	总表对应原件（含逐班明细、逐状态输出或活动账本）；按路径查阅。
 01_训练与选模	experiments/lagrangian_ppo_v1/runs/bg128-continuous-mixed-20261120-s03/evaluation/grade_swap/new/evaluation_complete.json	阶段一总表直接引用的原件；记录定位，内容保留在源目录。
 01_训练与选模	experiments/lagrangian_ppo_v1/runs/bg128-continuous-mixed-20261120-s03/evaluation/held_order_1/new/evaluation_complete.json	阶段一总表直接引用的原件；记录定位，内容保留在源目录。
 01_训练与选模	experiments/lagrangian_ppo_v1/runs/bg128-continuous-mixed-20261120-s03/evaluation/held_order_2/new/evaluation_complete.json	阶段一总表直接引用的原件；记录定位，内容保留在源目录。
@@ -234,6 +242,15 @@ category	source	reason
 04_泛化与鲁棒性	experiments/lagrangian_ppo_v1/runs/bg128-fleet-resilience-20261124-repair01	原始运行目录（未递归读取）；完成、开发、恢复或中断状态以证据总表为准。
 04_泛化与鲁棒性	experiments/lagrangian_ppo_v1/runs/bg128-fleet-resilience-20261124-repair01/models/dynamic/u0009/update.json	阶段一总表直接引用的原件；记录定位，内容保留在源目录。
 04_泛化与鲁棒性	experiments/lagrangian_ppo_v1/runs/bg128-fleet-resilience-20261124-repair01/models/static/u0009/update.json	阶段一总表直接引用的原件；记录定位，内容保留在源目录。
+02_消融实验	experiments/lagrangian_ppo_v1/runs/bg128-full-no-window-projection-20261128-s01	原始运行目录（未递归读取）；完成、开发、恢复或中断状态以证据总表为准。
+02_消融实验	experiments/lagrangian_ppo_v1/runs/bg128-full-no-window-projection-20261128-s01/arms/s01_BG128/updates/0032/checkpoint.pt	总表对应原件（含逐班明细、逐状态输出或活动账本）；按路径查阅。
+02_消融实验	experiments/lagrangian_ppo_v1/runs/bg128-full-no-window-projection-20261128-s01_materials	原始物料目录（未递归读取）。
+02_消融实验	experiments/lagrangian_ppo_v1/runs/bg128-full-no-window-projection-20261128-s02	原始运行目录（未递归读取）；完成、开发、恢复或中断状态以证据总表为准。
+02_消融实验	experiments/lagrangian_ppo_v1/runs/bg128-full-no-window-projection-20261128-s02/arms/s01_BG128/updates/0032/checkpoint.pt	总表对应原件（含逐班明细、逐状态输出或活动账本）；按路径查阅。
+02_消融实验	experiments/lagrangian_ppo_v1/runs/bg128-full-no-window-projection-20261128-s02_materials	原始物料目录（未递归读取）。
+02_消融实验	experiments/lagrangian_ppo_v1/runs/bg128-full-no-window-projection-20261128-s03	原始运行目录（未递归读取）；完成、开发、恢复或中断状态以证据总表为准。
+02_消融实验	experiments/lagrangian_ppo_v1/runs/bg128-full-no-window-projection-20261128-s03/arms/s01_BG128/updates/0032/checkpoint.pt	总表对应原件（含逐班明细、逐状态输出或活动账本）；按路径查阅。
+02_消融实验	experiments/lagrangian_ppo_v1/runs/bg128-full-no-window-projection-20261128-s03_materials	原始物料目录（未递归读取）。
 04_泛化与鲁棒性	experiments/lagrangian_ppo_v1/runs/bg128-full-s02-u32-fleet6-zero-shot10-20261124-001	原始运行目录（未递归读取）；完成、开发、恢复或中断状态以证据总表为准。
 02_消融实验	experiments/lagrangian_ppo_v1/runs/bg128-gat-depth-20261125-full-s04	原始运行目录（未递归读取）；完成、开发、恢复或中断状态以证据总表为准。
 02_消融实验	experiments/lagrangian_ppo_v1/runs/bg128-gat-depth-20261125-full-s04/evaluation/grade_swap/new/evaluation_complete.json	总表对应原件（含逐班明细、逐状态输出或活动账本）；按路径查阅。

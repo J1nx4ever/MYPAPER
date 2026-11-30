@@ -1,0 +1,199 @@
+{
+  "archived_186_state_exact_mask_verification": {
+    "path": "/home/jinx/Faith/experiments/lagrangian_ppo_v1/reports/token_attention_001/business_graph_summary_009/delayed_realization_001/projection_ablation_001/archived_state_mask_verification.json",
+    "sha256": "29ebf004b92eb98cac1af93718cf978d7fb41b4bb668b9ebd924d721c63bce0e"
+  },
+  "modules": {
+    "actor": {
+      "batch_norms": [],
+      "front_end_class": "business_graph_projection_ablation_v1.models._WindowMaskedEncoder",
+      "layer_norms": {
+        "state_encoder.graph_layers.0.norm": {
+          "class": "LayerNorm",
+          "eps": 1e-05,
+          "normalized_shape": [
+            64
+          ]
+        },
+        "state_encoder.graph_layers.1.norm": {
+          "class": "LayerNorm",
+          "eps": 1e-05,
+          "normalized_shape": [
+            64
+          ]
+        },
+        "state_encoder.token_encoder.global_ln": {
+          "class": "LayerNorm",
+          "eps": 1e-05,
+          "normalized_shape": [
+            64
+          ]
+        },
+        "state_encoder.token_encoder.junction_ln": {
+          "class": "LayerNorm",
+          "eps": 1e-05,
+          "normalized_shape": [
+            64
+          ]
+        },
+        "state_encoder.token_encoder.site_ln": {
+          "class": "LayerNorm",
+          "eps": 1e-05,
+          "normalized_shape": [
+            64
+          ]
+        },
+        "state_encoder.token_encoder.truck_ln": {
+          "class": "LayerNorm",
+          "eps": 1e-05,
+          "normalized_shape": [
+            64
+          ]
+        }
+      },
+      "model_class": "business_graph_summary_v1.models.Actor",
+      "parameter_count": 260481,
+      "probe": {
+        "candidate_encoder_probe_matches_equal_seed_full": true,
+        "captured_first_linear_input_matches_oracle_exactly": true,
+        "input": "two positive rows arange(1, 2*input_width+1)/input_width, float32",
+        "output_matches_equal_seed_full_on_manually_masked_probe": true,
+        "preserved_input_columns_in_masked_branch": 48,
+        "raw_width": 88,
+        "unaffected_candidate_columns": 40,
+        "zeroed_input_columns": 40
+      },
+      "summary_direct_children": {
+        "summary_action_encoder": [
+          "Linear(in_features=10, out_features=16, bias=True)",
+          "ReLU()"
+        ],
+        "summary_task_encoder": [
+          "Linear(in_features=88, out_features=32, bias=True)",
+          "ReLU()"
+        ]
+      }
+    },
+    "critic": {
+      "batch_norms": [],
+      "front_end_class": "business_graph_projection_ablation_v1.models._WindowMaskedEncoder",
+      "layer_norms": {
+        "state_encoder.graph_layers.0.norm": {
+          "class": "LayerNorm",
+          "eps": 1e-05,
+          "normalized_shape": [
+            64
+          ]
+        },
+        "state_encoder.graph_layers.1.norm": {
+          "class": "LayerNorm",
+          "eps": 1e-05,
+          "normalized_shape": [
+            64
+          ]
+        },
+        "state_encoder.token_encoder.global_ln": {
+          "class": "LayerNorm",
+          "eps": 1e-05,
+          "normalized_shape": [
+            64
+          ]
+        },
+        "state_encoder.token_encoder.junction_ln": {
+          "class": "LayerNorm",
+          "eps": 1e-05,
+          "normalized_shape": [
+            64
+          ]
+        },
+        "state_encoder.token_encoder.site_ln": {
+          "class": "LayerNorm",
+          "eps": 1e-05,
+          "normalized_shape": [
+            64
+          ]
+        },
+        "state_encoder.token_encoder.truck_ln": {
+          "class": "LayerNorm",
+          "eps": 1e-05,
+          "normalized_shape": [
+            64
+          ]
+        }
+      },
+      "model_class": "business_graph_summary_v1.models.MaterialCostCritic",
+      "parameter_count": 185297,
+      "probe": {
+        "candidate_encoder_probe_matches_equal_seed_full": null,
+        "captured_first_linear_input_matches_oracle_exactly": true,
+        "input": "two positive rows arange(1, 2*input_width+1)/input_width, float32",
+        "output_matches_equal_seed_full_on_manually_masked_probe": true,
+        "preserved_input_columns_in_masked_branch": 88,
+        "raw_width": 128,
+        "unaffected_candidate_columns": 0,
+        "zeroed_input_columns": 40
+      },
+      "summary_direct_children": {
+        "summary_encoder": [
+          "Linear(in_features=128, out_features=32, bias=True)",
+          "ReLU()"
+        ]
+      }
+    }
+  },
+  "physical_shifts_added": 0,
+  "ppo_updates_added": 0,
+  "protected_core": {
+    "path": "/home/jinx/Faith/python/episode_budget_ppo.py",
+    "sha256": "8e4cfa31c622f5e33756e304eea3f7526547db72ae93f7d9f00808845d61ef96"
+  },
+  "schema": "full-window-projection-summary-normalization-audit-v1",
+  "seed": 30673274389901,
+  "source_evidence": {
+    "business_graph_projection_ablation_v1/models.py": {
+      "matches_suite_source_pin": true,
+      "sha256": "137032148954aa9473324c2216153968e7a5937102ab35b909c71efceff08385"
+    },
+    "business_graph_projection_ablation_v1/runtime.py": {
+      "matches_suite_source_pin": true,
+      "sha256": "d73dc689727cfa50ebc862c609c6bcbc9eb20547d447d03e3212bd032245aaa6"
+    },
+    "business_graph_summary_v1/encoder.py": {
+      "matches_suite_source_pin": true,
+      "sha256": "364b56a045e5eedfe4d1c141b3feea9313f0017770c45d7a28b0747506d04b8f"
+    },
+    "business_graph_summary_v1/graph_layers.py": {
+      "matches_suite_source_pin": true,
+      "sha256": "ab25f60bf9eca7cc6f35a1127e37dd2afb18c7250d19f7e8193507fea9135764"
+    },
+    "business_graph_summary_v1/models.py": {
+      "matches_suite_source_pin": true,
+      "sha256": "6aa751bc89bced026fda2578c2a6aa3ff0c6ed1a8388ade0e561a0f5856a9ed1"
+    },
+    "grade_commitment_ppo_v1/features.py": {
+      "matches_suite_source_pin": true,
+      "sha256": "72b3547d5b8b34ff6b5cf62f71f1bda595d625765c3e5bd7ba3c9803359b66da"
+    },
+    "single_critic_task_query_v1/c_features.py": {
+      "matches_suite_source_pin": true,
+      "sha256": "a3f89ac60701d3b32c657770fd56a6fc66dfaf8c6d8b5d2d4bfa1f30873b5e6c"
+    }
+  },
+  "status": "PASS",
+  "suite": {
+    "path": "/home/jinx/Faith/experiments/lagrangian_ppo_v1/change_plans/token_attention_001/business_graph_summary_009/delayed_realization_001/projection_ablation_001/prepared_001/suite.json",
+    "sha256": "f40c78fdaaf3a470680a3d9b2b83e6c7ebb09b43a32228bd5f12a15078681678"
+  },
+  "torch_version": "2.9.1+cu128",
+  "verification": "Offline reconstruction of fresh frozen s01 suite learner; module tree plus first-layer hook probe",
+  "zero_based_half_open_ranges": [
+    [
+      46,
+      66
+    ],
+    [
+      68,
+      88
+    ]
+  ]
+}

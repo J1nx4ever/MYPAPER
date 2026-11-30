@@ -1,0 +1,1352 @@
+{
+  "schema": "projection-three-schedule-paper-tables-v1",
+  "index": {
+    "path": "/home/jinx/Faith/experiments/lagrangian_ppo_v1/reports/token_attention_001/business_graph_summary_009/delayed_realization_001/projection_ablation_001/three_seeds_001/paired_evaluation_summary.json",
+    "sha256": "89779cf1f0654627d759bf65c709310b590c416d47d57bc1640eb601835c0d28"
+  },
+  "sources": {
+    "s01": {
+      "comparison": {
+        "path": "/home/jinx/Faith/experiments/lagrangian_ppo_v1/reports/token_attention_001/business_graph_summary_009/delayed_realization_001/projection_ablation_001/projection-s01/paired_evaluation.json",
+        "sha256": "db3f7c3fd3d26a62c3206af985d7fc0949fc117aca68ee2589a723b9ed03aa2c"
+      },
+      "full_checkpoint": {
+        "path": "/home/jinx/Faith/experiments/lagrangian_ppo_v1/runs/bg128-continuous-mixed-20261119-001/arms/s01_BG128/updates/0032/checkpoint.pt",
+        "sha256": "b8b81c0821535cdfdff3c9352c11d69bc91d14fbe97694ab5f45c08fb97c3c9a"
+      },
+      "full_completion": {
+        "path": "/home/jinx/Faith/experiments/lagrangian_ppo_v1/runs/bg128-continuous-mixed-20261119-001/suite_complete.json",
+        "sha256": "e32326901f5c070c5bd64160c8978ea0b491947da7eb159f380c8ddef945bc9d"
+      },
+      "masked_checkpoint": {
+        "path": "/home/jinx/Faith/experiments/lagrangian_ppo_v1/runs/bg128-full-no-window-projection-20261128-s01/arms/s01_BG128/updates/0032/checkpoint.pt",
+        "sha256": "bc3f5df99c9f3a22b20c4af9a454d88ff9299588b7f14205bed21920571dc331"
+      },
+      "masked_completion": {
+        "path": "/home/jinx/Faith/experiments/lagrangian_ppo_v1/runs/bg128-full-no-window-projection-20261128-s01/suite_complete.json",
+        "sha256": "35c41d34fc36b529d7c4f439496d2f5c8e61995dd844fe95cee603d666870e4e"
+      }
+    },
+    "s02": {
+      "comparison": {
+        "path": "/home/jinx/Faith/experiments/lagrangian_ppo_v1/reports/token_attention_001/business_graph_summary_009/delayed_realization_001/projection_ablation_001/three_seeds_001/projection-s02/paired_evaluation.json",
+        "sha256": "f6b9908dd447a439d0d0066e3403bbad7bfa196c19d8621e319939b275f6f419"
+      },
+      "full_checkpoint": {
+        "path": "/home/jinx/Faith/experiments/lagrangian_ppo_v1/runs/bg128-continuous-mixed-20261120-s02/arms/s01_BG128/updates/0032/checkpoint.pt",
+        "sha256": "67b7b2c7104079836ccef8f5747e7aebb4e9e5a92dcaac67c94e42412f104f41"
+      },
+      "full_completion": {
+        "path": "/home/jinx/Faith/experiments/lagrangian_ppo_v1/runs/bg128-continuous-mixed-20261120-s02/suite_complete.json",
+        "sha256": "45d7735b6612b55404bdf240f2c7885667f5e80ba07ffaea07aa38eefdb808fc"
+      },
+      "masked_checkpoint": {
+        "path": "/home/jinx/Faith/experiments/lagrangian_ppo_v1/runs/bg128-full-no-window-projection-20261128-s02/arms/s01_BG128/updates/0032/checkpoint.pt",
+        "sha256": "170534b887c281bc61a85eee384402e282b983692846f0c91404f73c06ae3aa9"
+      },
+      "masked_completion": {
+        "path": "/home/jinx/Faith/experiments/lagrangian_ppo_v1/runs/bg128-full-no-window-projection-20261128-s02/suite_complete.json",
+        "sha256": "950f37e81803ec32a4ce4f3dbb358dadda5f73d436c4bd75e8a7eee2a8fae490"
+      }
+    },
+    "s03": {
+      "comparison": {
+        "path": "/home/jinx/Faith/experiments/lagrangian_ppo_v1/reports/token_attention_001/business_graph_summary_009/delayed_realization_001/projection_ablation_001/three_seeds_001/projection-s03/paired_evaluation.json",
+        "sha256": "f23b4d1e7dc03e26ecbbd57c2085fb91fa3868624aac3f21ae885c44f7b04ef7"
+      },
+      "full_checkpoint": {
+        "path": "/home/jinx/Faith/experiments/lagrangian_ppo_v1/runs/bg128-continuous-mixed-20261120-s03/arms/s01_BG128/updates/0032/checkpoint.pt",
+        "sha256": "f0844556cfb277f3292319bc66a8c3f24fa3d581110269d2f4c97e0c1b80281d"
+      },
+      "full_completion": {
+        "path": "/home/jinx/Faith/experiments/lagrangian_ppo_v1/runs/bg128-continuous-mixed-20261120-s03/suite_complete.json",
+        "sha256": "799afbff30c8ec2ba52d8b54747b9bed0fae78dac21ea4ad8bd8063b962d81ee"
+      },
+      "masked_checkpoint": {
+        "path": "/home/jinx/Faith/experiments/lagrangian_ppo_v1/runs/bg128-full-no-window-projection-20261128-s03/arms/s01_BG128/updates/0032/checkpoint.pt",
+        "sha256": "8b526eedf3838b11d5e50c60608e41c873981ebc5ea37bcb8029c6b54dd397e0"
+      },
+      "masked_completion": {
+        "path": "/home/jinx/Faith/experiments/lagrangian_ppo_v1/runs/bg128-full-no-window-projection-20261128-s03/suite_complete.json",
+        "sha256": "93595ace46e43e000f9de6c8b0e1de65146d78f081a7f5d434dbde9d58808111"
+      }
+    }
+  },
+  "direction": "masked Full minus Full",
+  "draws": 5000,
+  "bootstrap_seed": 20261128,
+  "units": {
+    "grade_rmse_pp": {
+      "estimate": "品位百分点",
+      "difference": "品位百分点"
+    },
+    "out_of_band_fraction_nonempty": {
+      "estimate": "%",
+      "difference": "百分点"
+    },
+    "cross_window_tons_per_shift": {
+      "estimate": "吨/班",
+      "difference": "吨/班"
+    },
+    "unprocessed_tons_at_shift_end_per_shift": {
+      "estimate": "吨/班",
+      "difference": "吨/班"
+    },
+    "complete_task_rate": {
+      "estimate": "%",
+      "difference": "百分点"
+    },
+    "failure_fraction_all_windows": {
+      "estimate": "%",
+      "difference": "百分点"
+    }
+  },
+  "uncertainty": {
+    "slot": "Sample variance of paired differences across finite bootstrap draws, ddof=1",
+    "schedule": "Sample variance of three paired point differences on the shared panel, ddof=1"
+  },
+  "scopes": {
+    "held_out": {
+      "counts": {
+        "s01": {
+          "ablation": {
+            "empty": 0,
+            "failed": 31,
+            "nonempty": 2000,
+            "out_of_band": 31,
+            "shifts": 500,
+            "windows": 2000
+          },
+          "full": {
+            "empty": 0,
+            "failed": 0,
+            "nonempty": 2000,
+            "out_of_band": 0,
+            "shifts": 500,
+            "windows": 2000
+          }
+        },
+        "s02": {
+          "ablation": {
+            "empty": 0,
+            "failed": 95,
+            "nonempty": 2000,
+            "out_of_band": 95,
+            "shifts": 500,
+            "windows": 2000
+          },
+          "full": {
+            "empty": 0,
+            "failed": 3,
+            "nonempty": 2000,
+            "out_of_band": 3,
+            "shifts": 500,
+            "windows": 2000
+          }
+        },
+        "s03": {
+          "ablation": {
+            "empty": 0,
+            "failed": 132,
+            "nonempty": 2000,
+            "out_of_band": 132,
+            "shifts": 500,
+            "windows": 2000
+          },
+          "full": {
+            "empty": 0,
+            "failed": 10,
+            "nonempty": 2000,
+            "out_of_band": 10,
+            "shifts": 500,
+            "windows": 2000
+          }
+        }
+      },
+      "metrics": {
+        "grade_rmse_pp": {
+          "by_schedule": {
+            "s01": {
+              "full": 0.31671744758333864,
+              "ablation": 0.41642616701189256,
+              "delta": 0.09970871942855392,
+              "slot_ci95": [
+                0.08618856083304464,
+                0.11356122944867442
+              ],
+              "slot_se": 0.007028259963233062,
+              "slot_variance": 4.9396438110784805e-05,
+              "defined_draws": 5000
+            },
+            "s02": {
+              "full": 0.29954100941715334,
+              "ablation": 0.5048301181237292,
+              "delta": 0.2052891087065759,
+              "slot_ci95": [
+                0.18409523765914398,
+                0.22686294043591793
+              ],
+              "slot_se": 0.010943332022874803,
+              "slot_variance": 0.0001197565157628771,
+              "defined_draws": 5000
+            },
+            "s03": {
+              "full": 0.32703253404077814,
+              "ablation": 0.5433959400476175,
+              "delta": 0.21636340600683934,
+              "slot_ci95": [
+                0.19625613174508766,
+                0.23581486786785077
+              ],
+              "slot_se": 0.010214101366909301,
+              "slot_variance": 0.00010432786673349847,
+              "defined_draws": 5000
+            }
+          },
+          "across_schedules": {
+            "mean_delta": 0.17378707804732305,
+            "schedule_sd": 0.06439225440153405,
+            "schedule_variance": 0.0041463624269118815,
+            "schedule_t95": [
+              0.013827850545833381,
+              0.3337463055488127
+            ],
+            "fixed_weights_slot_ci95": [
+              0.16301143196251663,
+              0.1846931631659161
+            ],
+            "fixed_weights_slot_se": 0.005550431293215163,
+            "fixed_weights_slot_variance": 3.0807287540702144e-05,
+            "defined_draws": 5000,
+            "positive": 3,
+            "negative": 0,
+            "ties": 0
+          }
+        },
+        "out_of_band_fraction_nonempty": {
+          "by_schedule": {
+            "s01": {
+              "full": 0.0,
+              "ablation": 1.55,
+              "delta": 1.55,
+              "slot_ci95": [
+                1.05,
+                2.1
+              ],
+              "slot_se": 0.2728078533051514,
+              "slot_variance": 0.074424124824965,
+              "defined_draws": 5000
+            },
+            "s02": {
+              "full": 0.15,
+              "ablation": 4.75,
+              "delta": 4.6,
+              "slot_ci95": [
+                3.6487499999999997,
+                5.6499999999999995
+              ],
+              "slot_se": 0.5182923161546937,
+              "slot_variance": 0.268626924984997,
+              "defined_draws": 5000
+            },
+            "s03": {
+              "full": 0.5,
+              "ablation": 6.6000000000000005,
+              "delta": 6.1000000000000005,
+              "slot_ci95": [
+                4.95,
+                7.249999999999999
+              ],
+              "slot_se": 0.5773296855464496,
+              "slot_variance": 0.33330956581316235,
+              "defined_draws": 5000
+            }
+          },
+          "across_schedules": {
+            "mean_delta": 4.083333333333333,
+            "schedule_sd": 2.3185843381971973,
+            "schedule_variance": 5.375833333333335,
+            "schedule_t95": [
+              -1.67634945898463,
+              9.843016125651296
+            ],
+            "fixed_weights_slot_ci95": [
+              3.5500000000000003,
+              4.65
+            ],
+            "fixed_weights_slot_se": 0.2816124731204274,
+            "fixed_weights_slot_variance": 0.07930558501700345,
+            "defined_draws": 5000,
+            "positive": 3,
+            "negative": 0,
+            "ties": 0
+          }
+        },
+        "cross_window_tons_per_shift": {
+          "by_schedule": {
+            "s01": {
+              "full": 804.7406270937462,
+              "ablation": 724.5647198343936,
+              "delta": -80.17590725935258,
+              "slot_ci95": [
+                -103.21129151402468,
+                -56.351272856456625
+              ],
+              "slot_se": 12.016420599842444,
+              "slot_variance": 144.39436403231787,
+              "defined_draws": 5000
+            },
+            "s02": {
+              "full": 776.9438752905984,
+              "ablation": 855.2409156082139,
+              "delta": 78.29704031761548,
+              "slot_ci95": [
+                54.899187411933625,
+                100.25536792345562
+              ],
+              "slot_se": 11.513085758548485,
+              "slot_variance": 132.55114368369192,
+              "defined_draws": 5000
+            },
+            "s03": {
+              "full": 730.907453132668,
+              "ablation": 738.0356183170019,
+              "delta": 7.128165184333852,
+              "slot_ci95": [
+                -14.865277350173509,
+                27.794279618517496
+              ],
+              "slot_se": 10.72559333211257,
+              "slot_variance": 115.03835232585763,
+              "defined_draws": 5000
+            }
+          },
+          "across_schedules": {
+            "mean_delta": 1.7497660808655837,
+            "schedule_sd": 79.3732584761408,
+            "schedule_variance": 6300.114161120258,
+            "schedule_t95": [
+              -195.42433860177889,
+              198.92387076351005
+            ],
+            "fixed_weights_slot_ci95": [
+              -9.85137897759805,
+              13.182490988475784
+            ],
+            "fixed_weights_slot_se": 5.931135829866464,
+            "fixed_weights_slot_variance": 35.17837223232574,
+            "defined_draws": 5000,
+            "positive": 2,
+            "negative": 1,
+            "ties": 0
+          }
+        },
+        "unprocessed_tons_at_shift_end_per_shift": {
+          "by_schedule": {
+            "s01": {
+              "full": 302.0432746127309,
+              "ablation": 332.8047369642982,
+              "delta": 30.761462351567275,
+              "slot_ci95": [
+                21.084161180796194,
+                40.08758460564501
+              ],
+              "slot_se": 4.8973930473692135,
+              "slot_variance": 23.984458660420312,
+              "defined_draws": 5000
+            },
+            "s02": {
+              "full": 320.0913669396015,
+              "ablation": 277.5144728835302,
+              "delta": -42.57689405607135,
+              "slot_ci95": [
+                -54.78708253942744,
+                -30.16836325883831
+              ],
+              "slot_se": 6.310819985440047,
+              "slot_variance": 39.826448888629514,
+              "defined_draws": 5000
+            },
+            "s03": {
+              "full": 317.69212834942493,
+              "ablation": 337.5761266759294,
+              "delta": 19.883998326504468,
+              "slot_ci95": [
+                11.568880904303047,
+                28.7999361986335
+              ],
+              "slot_se": 4.37373917286146,
+              "slot_variance": 19.12959435222285,
+              "defined_draws": 5000
+            }
+          },
+          "across_schedules": {
+            "mean_delta": 2.689522207333463,
+            "schedule_sd": 39.57734373227963,
+            "schedule_variance": 1566.3661369030137,
+            "schedule_t95": [
+              -95.62604988770956,
+              101.00509430237649
+            ],
+            "fixed_weights_slot_ci95": [
+              -3.504366262775045,
+              8.774006345465844
+            ],
+            "fixed_weights_slot_se": 3.125682005241893,
+            "fixed_weights_slot_variance": 9.769887997892981,
+            "defined_draws": 5000,
+            "positive": 2,
+            "negative": 1,
+            "ties": 0
+          }
+        },
+        "complete_task_rate": {
+          "by_schedule": {
+            "s01": {
+              "full": 99.6,
+              "ablation": 94.0,
+              "delta": -5.600000000000005,
+              "slot_ci95": [
+                -7.799999999999995,
+                -3.600000000000003
+              ],
+              "slot_se": 1.0715016681111356,
+              "slot_variance": 1.1481158247649463,
+              "defined_draws": 5000
+            },
+            "s02": {
+              "full": 99.2,
+              "ablation": 76.8,
+              "delta": -22.4,
+              "slot_ci95": [
+                -26.200000000000003,
+                -18.799999999999994
+              ],
+              "slot_se": 1.9066628523801827,
+              "slot_variance": 3.635363232646535,
+              "defined_draws": 5000
+            },
+            "s03": {
+              "full": 97.6,
+              "ablation": 75.2,
+              "delta": -22.4,
+              "slot_ci95": [
+                -26.6,
+                -18.199999999999996
+              ],
+              "slot_se": 2.151572436705324,
+              "slot_variance": 4.629263950390086,
+              "defined_draws": 5000
+            }
+          },
+          "across_schedules": {
+            "mean_delta": -16.8,
+            "schedule_sd": 9.699484522385708,
+            "schedule_variance": 94.07999999999991,
+            "schedule_t95": [
+              -40.89485528629838,
+              7.294855286298382
+            ],
+            "fixed_weights_slot_ci95": [
+              -18.999999999999996,
+              -14.73333333333333
+            ],
+            "fixed_weights_slot_se": 1.0792449150347838,
+            "fixed_weights_slot_variance": 1.1647695866284378,
+            "defined_draws": 5000,
+            "positive": 0,
+            "negative": 3,
+            "ties": 0
+          }
+        },
+        "failure_fraction_all_windows": {
+          "by_schedule": {
+            "s01": {
+              "full": 0.0,
+              "ablation": 1.55,
+              "delta": 1.55,
+              "slot_ci95": [
+                1.05,
+                2.1
+              ],
+              "slot_se": 0.2728078533051514,
+              "slot_variance": 0.074424124824965,
+              "defined_draws": 5000
+            },
+            "s02": {
+              "full": 0.15,
+              "ablation": 4.75,
+              "delta": 4.6,
+              "slot_ci95": [
+                3.6487499999999997,
+                5.6499999999999995
+              ],
+              "slot_se": 0.5182923161546937,
+              "slot_variance": 0.268626924984997,
+              "defined_draws": 5000
+            },
+            "s03": {
+              "full": 0.5,
+              "ablation": 6.6000000000000005,
+              "delta": 6.1000000000000005,
+              "slot_ci95": [
+                4.95,
+                7.249999999999999
+              ],
+              "slot_se": 0.5773296855464496,
+              "slot_variance": 0.33330956581316235,
+              "defined_draws": 5000
+            }
+          },
+          "across_schedules": {
+            "mean_delta": 4.083333333333333,
+            "schedule_sd": 2.3185843381971973,
+            "schedule_variance": 5.375833333333335,
+            "schedule_t95": [
+              -1.67634945898463,
+              9.843016125651296
+            ],
+            "fixed_weights_slot_ci95": [
+              3.5500000000000003,
+              4.65
+            ],
+            "fixed_weights_slot_se": 0.2816124731204274,
+            "fixed_weights_slot_variance": 0.07930558501700345,
+            "defined_draws": 5000,
+            "positive": 3,
+            "negative": 0,
+            "ties": 0
+          }
+        }
+      }
+    },
+    "nominal": {
+      "counts": {
+        "s01": {
+          "ablation": {
+            "empty": 0,
+            "failed": 7,
+            "nonempty": 400,
+            "out_of_band": 7,
+            "shifts": 100,
+            "windows": 400
+          },
+          "full": {
+            "empty": 0,
+            "failed": 2,
+            "nonempty": 400,
+            "out_of_band": 2,
+            "shifts": 100,
+            "windows": 400
+          }
+        },
+        "s02": {
+          "ablation": {
+            "empty": 0,
+            "failed": 32,
+            "nonempty": 400,
+            "out_of_band": 32,
+            "shifts": 100,
+            "windows": 400
+          },
+          "full": {
+            "empty": 0,
+            "failed": 1,
+            "nonempty": 400,
+            "out_of_band": 1,
+            "shifts": 100,
+            "windows": 400
+          }
+        },
+        "s03": {
+          "ablation": {
+            "empty": 0,
+            "failed": 27,
+            "nonempty": 400,
+            "out_of_band": 27,
+            "shifts": 100,
+            "windows": 400
+          },
+          "full": {
+            "empty": 0,
+            "failed": 2,
+            "nonempty": 400,
+            "out_of_band": 2,
+            "shifts": 100,
+            "windows": 400
+          }
+        }
+      },
+      "metrics": {
+        "grade_rmse_pp": {
+          "by_schedule": {
+            "s01": {
+              "full": 0.32679333445046704,
+              "ablation": 0.39791265084582583,
+              "delta": 0.07111931639535879,
+              "slot_ci95": [
+                0.03662698850618017,
+                0.10496359592041149
+              ],
+              "slot_se": 0.017533206864743963,
+              "slot_variance": 0.0003074133429619048,
+              "defined_draws": 5000
+            },
+            "s02": {
+              "full": 0.288004641200862,
+              "ablation": 0.5619402392618509,
+              "delta": 0.2739355980609889,
+              "slot_ci95": [
+                0.22878448039526947,
+                0.31842756391180643
+              ],
+              "slot_se": 0.02291783818775952,
+              "slot_variance": 0.0005252273072003285,
+              "defined_draws": 5000
+            },
+            "s03": {
+              "full": 0.3073560377035903,
+              "ablation": 0.5547460696529973,
+              "delta": 0.247390031949407,
+              "slot_ci95": [
+                0.19556873553073273,
+                0.2984474968724428
+              ],
+              "slot_se": 0.026249906837222132,
+              "slot_variance": 0.0006890576089628413,
+              "defined_draws": 5000
+            }
+          },
+          "across_schedules": {
+            "mean_delta": 0.1974816488019182,
+            "schedule_sd": 0.11023495842275016,
+            "schedule_variance": 0.012151746058465456,
+            "schedule_t95": [
+              -0.07635716856587166,
+              0.4713204661697081
+            ],
+            "fixed_weights_slot_ci95": [
+              0.16939050006035153,
+              0.2241896743105382
+            ],
+            "fixed_weights_slot_se": 0.013904450695711317,
+            "fixed_weights_slot_variance": 0.00019333374914946692,
+            "defined_draws": 5000,
+            "positive": 3,
+            "negative": 0,
+            "ties": 0
+          }
+        },
+        "out_of_band_fraction_nonempty": {
+          "by_schedule": {
+            "s01": {
+              "full": 0.5,
+              "ablation": 1.7500000000000002,
+              "delta": 1.25,
+              "slot_ci95": [
+                0.0,
+                2.75
+              ],
+              "slot_se": 0.7311852271259818,
+              "slot_variance": 0.5346318363672735,
+              "defined_draws": 5000
+            },
+            "s02": {
+              "full": 0.25,
+              "ablation": 8.0,
+              "delta": 7.75,
+              "slot_ci95": [
+                5.25,
+                10.5
+              ],
+              "slot_se": 1.3346078920960753,
+              "slot_variance": 1.7811782256451294,
+              "defined_draws": 5000
+            },
+            "s03": {
+              "full": 0.5,
+              "ablation": 6.75,
+              "delta": 6.25,
+              "slot_ci95": [
+                3.75,
+                9.0
+              ],
+              "slot_se": 1.339073306792497,
+              "slot_variance": 1.7931173209641926,
+              "defined_draws": 5000
+            }
+          },
+          "across_schedules": {
+            "mean_delta": 5.083333333333333,
+            "schedule_sd": 3.4034296427770228,
+            "schedule_variance": 11.583333333333332,
+            "schedule_t95": [
+              -3.3712545914732517,
+              13.537921258139917
+            ],
+            "fixed_weights_slot_ci95": [
+              3.7500000000000004,
+              6.416666666666666
+            ],
+            "fixed_weights_slot_se": 0.6717418985510633,
+            "fixed_weights_slot_variance": 0.451237178268987,
+            "defined_draws": 5000,
+            "positive": 3,
+            "negative": 0,
+            "ties": 0
+          }
+        },
+        "cross_window_tons_per_shift": {
+          "by_schedule": {
+            "s01": {
+              "full": 836.7653523832715,
+              "ablation": 704.6230789994935,
+              "delta": -132.14227338377805,
+              "slot_ci95": [
+                -181.20658088844147,
+                -85.89101489001955
+              ],
+              "slot_se": 24.415904157456037,
+              "slot_variance": 596.1363758260791,
+              "defined_draws": 5000
+            },
+            "s02": {
+              "full": 760.6443788974861,
+              "ablation": 814.4980123726359,
+              "delta": 53.85363347514976,
+              "slot_ci95": [
+                0.7368289798097412,
+                106.2262228324732
+              ],
+              "slot_se": 27.246808940731313,
+              "slot_variance": 742.3885974527159,
+              "defined_draws": 5000
+            },
+            "s03": {
+              "full": 688.7944782585857,
+              "ablation": 757.6574889890564,
+              "delta": 68.8630107304707,
+              "slot_ci95": [
+                19.727931896301914,
+                116.25245614362576
+              ],
+              "slot_se": 25.123953998223215,
+              "slot_variance": 631.2130645048362,
+              "defined_draws": 5000
+            }
+          },
+          "across_schedules": {
+            "mean_delta": -3.1418763927191926,
+            "schedule_sd": 111.96940282633567,
+            "schedule_variance": 12537.147169286225,
+            "schedule_t95": [
+              -281.2892925123367,
+              275.0055397268983
+            ],
+            "fixed_weights_slot_ci95": [
+              -33.234638930865486,
+              27.281254037770974
+            ],
+            "fixed_weights_slot_se": 15.211555634636998,
+            "fixed_weights_slot_variance": 231.3914248256566,
+            "defined_draws": 5000,
+            "positive": 2,
+            "negative": 1,
+            "ties": 0
+          }
+        },
+        "unprocessed_tons_at_shift_end_per_shift": {
+          "by_schedule": {
+            "s01": {
+              "full": 300.957167699511,
+              "ablation": 323.48085774993916,
+              "delta": 22.523690050428172,
+              "slot_ci95": [
+                -0.7001551828470296,
+                45.2620597922309
+              ],
+              "slot_se": 11.535464329451782,
+              "slot_variance": 133.06693729605448,
+              "defined_draws": 5000
+            },
+            "s02": {
+              "full": 311.1882724092057,
+              "ablation": 282.8191890030597,
+              "delta": -28.36908340614599,
+              "slot_ci95": [
+                -53.5673851100813,
+                -3.9572794088619756
+              ],
+              "slot_se": 12.660381364116914,
+              "slot_variance": 160.28525628487884,
+              "defined_draws": 5000
+            },
+            "s03": {
+              "full": 339.24449135026384,
+              "ablation": 331.5351313131196,
+              "delta": -7.709360037144222,
+              "slot_ci95": [
+                -22.53286573223856,
+                6.974635976089834
+              ],
+              "slot_se": 7.567524241338754,
+              "slot_variance": 57.26742314324969,
+              "defined_draws": 5000
+            }
+          },
+          "across_schedules": {
+            "mean_delta": -4.518251130954013,
+            "schedule_sd": 25.596014915684037,
+            "schedule_variance": 655.1559795639197,
+            "schedule_t95": [
+              -68.10227705274073,
+              59.0657747908327
+            ],
+            "fixed_weights_slot_ci95": [
+              -17.242287885940755,
+              8.152934100173518
+            ],
+            "fixed_weights_slot_se": 6.382057753740322,
+            "fixed_weights_slot_variance": 40.73066117207697,
+            "defined_draws": 5000,
+            "positive": 1,
+            "negative": 2,
+            "ties": 0
+          }
+        },
+        "complete_task_rate": {
+          "by_schedule": {
+            "s01": {
+              "full": 97.0,
+              "ablation": 93.0,
+              "delta": -3.9999999999999925,
+              "slot_ci95": [
+                -9.999999999999998,
+                2.0000000000000018
+              ],
+              "slot_se": 3.085426150616179,
+              "slot_variance": 9.519854530906173,
+              "defined_draws": 5000
+            },
+            "s02": {
+              "full": 99.0,
+              "ablation": 71.0,
+              "delta": -28.000000000000004,
+              "slot_ci95": [
+                -37.0,
+                -18.999999999999993
+              ],
+              "slot_se": 4.609302039686552,
+              "slot_variance": 21.245665293058615,
+              "defined_draws": 5000
+            },
+            "s03": {
+              "full": 98.0,
+              "ablation": 77.0,
+              "delta": -20.999999999999996,
+              "slot_ci95": [
+                -29.000000000000004,
+                -13.0
+              ],
+              "slot_se": 4.294931506709912,
+              "slot_variance": 18.446436647329474,
+              "defined_draws": 5000
+            }
+          },
+          "across_schedules": {
+            "mean_delta": -17.666666666666664,
+            "schedule_sd": 12.342339054382418,
+            "schedule_variance": 152.33333333333348,
+            "schedule_t95": [
+              -48.326736562486985,
+              12.993403229153655
+            ],
+            "fixed_weights_slot_ci95": [
+              -22.0,
+              -13.33333333333333
+            ],
+            "fixed_weights_slot_se": 2.3018389506507986,
+            "fixed_weights_slot_variance": 5.2984625547331685,
+            "defined_draws": 5000,
+            "positive": 0,
+            "negative": 3,
+            "ties": 0
+          }
+        },
+        "failure_fraction_all_windows": {
+          "by_schedule": {
+            "s01": {
+              "full": 0.5,
+              "ablation": 1.7500000000000002,
+              "delta": 1.25,
+              "slot_ci95": [
+                0.0,
+                2.75
+              ],
+              "slot_se": 0.7311852271259818,
+              "slot_variance": 0.5346318363672735,
+              "defined_draws": 5000
+            },
+            "s02": {
+              "full": 0.25,
+              "ablation": 8.0,
+              "delta": 7.75,
+              "slot_ci95": [
+                5.25,
+                10.5
+              ],
+              "slot_se": 1.3346078920960753,
+              "slot_variance": 1.7811782256451294,
+              "defined_draws": 5000
+            },
+            "s03": {
+              "full": 0.5,
+              "ablation": 6.75,
+              "delta": 6.25,
+              "slot_ci95": [
+                3.75,
+                9.0
+              ],
+              "slot_se": 1.339073306792497,
+              "slot_variance": 1.7931173209641926,
+              "defined_draws": 5000
+            }
+          },
+          "across_schedules": {
+            "mean_delta": 5.083333333333333,
+            "schedule_sd": 3.4034296427770228,
+            "schedule_variance": 11.583333333333332,
+            "schedule_t95": [
+              -3.3712545914732517,
+              13.537921258139917
+            ],
+            "fixed_weights_slot_ci95": [
+              3.7500000000000004,
+              6.416666666666666
+            ],
+            "fixed_weights_slot_se": 0.6717418985510633,
+            "fixed_weights_slot_variance": 0.451237178268987,
+            "defined_draws": 5000,
+            "positive": 3,
+            "negative": 0,
+            "ties": 0
+          }
+        }
+      }
+    },
+    "grade_swap": {
+      "counts": {
+        "s01": {
+          "ablation": {
+            "empty": 0,
+            "failed": 13,
+            "nonempty": 400,
+            "out_of_band": 13,
+            "shifts": 100,
+            "windows": 400
+          },
+          "full": {
+            "empty": 0,
+            "failed": 1,
+            "nonempty": 400,
+            "out_of_band": 1,
+            "shifts": 100,
+            "windows": 400
+          }
+        },
+        "s02": {
+          "ablation": {
+            "empty": 0,
+            "failed": 25,
+            "nonempty": 400,
+            "out_of_band": 25,
+            "shifts": 100,
+            "windows": 400
+          },
+          "full": {
+            "empty": 0,
+            "failed": 2,
+            "nonempty": 400,
+            "out_of_band": 2,
+            "shifts": 100,
+            "windows": 400
+          }
+        },
+        "s03": {
+          "ablation": {
+            "empty": 0,
+            "failed": 25,
+            "nonempty": 400,
+            "out_of_band": 25,
+            "shifts": 100,
+            "windows": 400
+          },
+          "full": {
+            "empty": 0,
+            "failed": 2,
+            "nonempty": 400,
+            "out_of_band": 2,
+            "shifts": 100,
+            "windows": 400
+          }
+        }
+      },
+      "metrics": {
+        "grade_rmse_pp": {
+          "by_schedule": {
+            "s01": {
+              "full": 0.32489810683006487,
+              "ablation": 0.4544858682192468,
+              "delta": 0.12958776138918193,
+              "slot_ci95": [
+                0.09452763454828828,
+                0.16348890804071575
+              ],
+              "slot_se": 0.017583323648190874,
+              "slot_variance": 0.00030917327051702847,
+              "defined_draws": 5000
+            },
+            "s02": {
+              "full": 0.35298217348354916,
+              "ablation": 0.5358163293430479,
+              "delta": 0.18283415585949875,
+              "slot_ci95": [
+                0.13377512383760737,
+                0.23090725009627494
+              ],
+              "slot_se": 0.024852781459585728,
+              "slot_variance": 0.0006176607462779281,
+              "defined_draws": 5000
+            },
+            "s03": {
+              "full": 0.35962998323244605,
+              "ablation": 0.5332964602863697,
+              "delta": 0.17366647705392363,
+              "slot_ci95": [
+                0.1285383386883494,
+                0.21851750414841442
+              ],
+              "slot_se": 0.023044677943007255,
+              "slot_variance": 0.0005310571814969251,
+              "defined_draws": 5000
+            }
+          },
+          "across_schedules": {
+            "mean_delta": 0.16202946476753477,
+            "schedule_sd": 0.02846681703733876,
+            "schedule_variance": 0.0008103596722373203,
+            "schedule_t95": [
+              0.09131397103246108,
+              0.23274495850260846
+            ],
+            "fixed_weights_slot_ci95": [
+              0.1388732975206397,
+              0.1846259816033823
+            ],
+            "fixed_weights_slot_se": 0.011591180648878055,
+            "fixed_weights_slot_variance": 0.0001343554688349251,
+            "defined_draws": 5000,
+            "positive": 3,
+            "negative": 0,
+            "ties": 0
+          }
+        },
+        "out_of_band_fraction_nonempty": {
+          "by_schedule": {
+            "s01": {
+              "full": 0.25,
+              "ablation": 3.25,
+              "delta": 3.0000000000000004,
+              "slot_ci95": [
+                1.25,
+                4.75
+              ],
+              "slot_se": 0.8686510639688337,
+              "slot_variance": 0.7545546709341868,
+              "defined_draws": 5000
+            },
+            "s02": {
+              "full": 0.5,
+              "ablation": 6.25,
+              "delta": 5.75,
+              "slot_ci95": [
+                3.4999999999999996,
+                8.249999999999998
+              ],
+              "slot_se": 1.2060900580577012,
+              "slot_variance": 1.4546532281456288,
+              "defined_draws": 5000
+            },
+            "s03": {
+              "full": 0.5,
+              "ablation": 6.25,
+              "delta": 5.75,
+              "slot_ci95": [
+                3.25,
+                8.25
+              ],
+              "slot_se": 1.2907013488775778,
+              "slot_variance": 1.6659099719943988,
+              "defined_draws": 5000
+            }
+          },
+          "across_schedules": {
+            "mean_delta": 4.833333333333334,
+            "schedule_sd": 1.5877132402714706,
+            "schedule_variance": 2.5208333333333326,
+            "schedule_t95": [
+              0.8892349977785374,
+              8.77743166888813
+            ],
+            "fixed_weights_slot_ci95": [
+              3.5833333333333335,
+              6.166666666666667
+            ],
+            "fixed_weights_slot_se": 0.6735436624812152,
+            "fixed_weights_slot_variance": 0.4536610652686092,
+            "defined_draws": 5000,
+            "positive": 3,
+            "negative": 0,
+            "ties": 0
+          }
+        },
+        "cross_window_tons_per_shift": {
+          "by_schedule": {
+            "s01": {
+              "full": 819.1311103682237,
+              "ablation": 746.1556098472815,
+              "delta": -72.9755005209422,
+              "slot_ci95": [
+                -117.4979813579915,
+                -28.952536452851426
+              ],
+              "slot_se": 22.5717798442795,
+              "slot_variance": 509.4852453386223,
+              "defined_draws": 5000
+            },
+            "s02": {
+              "full": 730.9928993466332,
+              "ablation": 821.1778870224776,
+              "delta": 90.18498767584447,
+              "slot_ci95": [
+                42.136722881503154,
+                137.38103055492246
+              ],
+              "slot_se": 23.854089228759758,
+              "slot_variance": 569.0175729336323,
+              "defined_draws": 5000
+            },
+            "s03": {
+              "full": 704.6113502232074,
+              "ablation": 753.6526601343567,
+              "delta": 49.041309911149256,
+              "slot_ci95": [
+                -1.2350396920260769,
+                99.20319935867218
+              ],
+              "slot_se": 25.85125898030865,
+              "slot_variance": 668.2875908669886,
+              "defined_draws": 5000
+            }
+          },
+          "across_schedules": {
+            "mean_delta": 22.08359902201717,
+            "schedule_sd": 84.85502259406903,
+            "schedule_variance": 7200.374859439965,
+            "schedule_t95": [
+              -188.7079626327238,
+              232.87516067675816
+            ],
+            "fixed_weights_slot_ci95": [
+              -4.226616380115348,
+              48.27430558798378
+            ],
+            "fixed_weights_slot_se": 13.471506477512648,
+            "fixed_weights_slot_variance": 181.48148677366524,
+            "defined_draws": 5000,
+            "positive": 2,
+            "negative": 1,
+            "ties": 0
+          }
+        },
+        "unprocessed_tons_at_shift_end_per_shift": {
+          "by_schedule": {
+            "s01": {
+              "full": 287.3063877633755,
+              "ablation": 341.2825037218203,
+              "delta": 53.97611595844484,
+              "slot_ci95": [
+                33.24210025098817,
+                74.9472330011122
+              ],
+              "slot_se": 10.622836089547693,
+              "slot_variance": 112.84464658539693,
+              "defined_draws": 5000
+            },
+            "s02": {
+              "full": 330.20329307946434,
+              "ablation": 315.1925436553548,
+              "delta": -15.01074942410952,
+              "slot_ci95": [
+                -34.70191960788303,
+                3.62591683229768
+              ],
+              "slot_se": 9.787099143764069,
+              "slot_variance": 95.78730964986738,
+              "defined_draws": 5000
+            },
+            "s03": {
+              "full": 331.93376297495377,
+              "ablation": 329.3134525289178,
+              "delta": -2.620310446035944,
+              "slot_ci95": [
+                -20.187325331719418,
+                15.340758542732939
+              ],
+              "slot_se": 8.868016116453315,
+              "slot_variance": 78.64170984167573,
+              "defined_draws": 5000
+            }
+          },
+          "across_schedules": {
+            "mean_delta": 12.11501869609979,
+            "schedule_sd": 36.778313481221176,
+            "schedule_variance": 1352.6443425229752,
+            "schedule_t95": [
+              -79.2473767960451,
+              103.4774141882447
+            ],
+            "fixed_weights_slot_ci95": [
+              0.870638585076828,
+              23.17874742816856
+            ],
+            "fixed_weights_slot_se": 5.789017571977346,
+            "fixed_weights_slot_variance": 33.51272444866248,
+            "defined_draws": 5000,
+            "positive": 1,
+            "negative": 2,
+            "ties": 0
+          }
+        },
+        "complete_task_rate": {
+          "by_schedule": {
+            "s01": {
+              "full": 99.0,
+              "ablation": 87.0,
+              "delta": -12.0,
+              "slot_ci95": [
+                -18.999999999999993,
+                -5.000000000000004
+              ],
+              "slot_se": 3.4746042558753363,
+              "slot_variance": 12.072874734946998,
+              "defined_draws": 5000
+            },
+            "s02": {
+              "full": 98.0,
+              "ablation": 74.0,
+              "delta": -24.0,
+              "slot_ci95": [
+                -32.99999999999999,
+                -15.000000000000002
+              ],
+              "slot_se": 4.680427514698212,
+              "slot_variance": 21.90640172034408,
+              "defined_draws": 5000
+            },
+            "s03": {
+              "full": 98.0,
+              "ablation": 78.0,
+              "delta": -19.999999999999996,
+              "slot_ci95": [
+                -28.999999999999993,
+                -12.0
+              ],
+              "slot_se": 4.316113618448138,
+              "slot_variance": 18.628836767353476,
+              "defined_draws": 5000
+            }
+          },
+          "across_schedules": {
+            "mean_delta": -18.666666666666664,
+            "schedule_sd": 6.110100926607786,
+            "schedule_variance": 37.33333333333333,
+            "schedule_t95": [
+              -33.84499880086561,
+              -3.488334532467721
+            ],
+            "fixed_weights_slot_ci95": [
+              -23.666666666666668,
+              -13.999999999999998
+            ],
+            "fixed_weights_slot_se": 2.4918753927592476,
+            "fixed_weights_slot_variance": 6.209442973039056,
+            "defined_draws": 5000,
+            "positive": 0,
+            "negative": 3,
+            "ties": 0
+          }
+        },
+        "failure_fraction_all_windows": {
+          "by_schedule": {
+            "s01": {
+              "full": 0.25,
+              "ablation": 3.25,
+              "delta": 3.0000000000000004,
+              "slot_ci95": [
+                1.25,
+                4.75
+              ],
+              "slot_se": 0.8686510639688337,
+              "slot_variance": 0.7545546709341868,
+              "defined_draws": 5000
+            },
+            "s02": {
+              "full": 0.5,
+              "ablation": 6.25,
+              "delta": 5.75,
+              "slot_ci95": [
+                3.4999999999999996,
+                8.249999999999998
+              ],
+              "slot_se": 1.2060900580577012,
+              "slot_variance": 1.4546532281456288,
+              "defined_draws": 5000
+            },
+            "s03": {
+              "full": 0.5,
+              "ablation": 6.25,
+              "delta": 5.75,
+              "slot_ci95": [
+                3.25,
+                8.25
+              ],
+              "slot_se": 1.2907013488775778,
+              "slot_variance": 1.6659099719943988,
+              "defined_draws": 5000
+            }
+          },
+          "across_schedules": {
+            "mean_delta": 4.833333333333334,
+            "schedule_sd": 1.5877132402714706,
+            "schedule_variance": 2.5208333333333326,
+            "schedule_t95": [
+              0.8892349977785374,
+              8.77743166888813
+            ],
+            "fixed_weights_slot_ci95": [
+              3.5833333333333335,
+              6.166666666666667
+            ],
+            "fixed_weights_slot_se": 0.6735436624812152,
+            "fixed_weights_slot_variance": 0.4536610652686092,
+            "defined_draws": 5000,
+            "positive": 3,
+            "negative": 0,
+            "ties": 0
+          }
+        }
+      }
+    }
+  }
+}
