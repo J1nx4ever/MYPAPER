@@ -2218,6 +2218,35 @@
         "S336",
         "S337"
       ]
+    },
+    {
+      "id": "T09",
+      "family": "连续运行与跨班交接",
+      "experiment": "A 图 100 条 24 小时连续三班轨迹",
+      "status": "完成并封存",
+      "policy": "BG128 Full s02/u32",
+      "train": "引用冻结策略，评估更新 0 次。",
+      "evaluation": "100 条独立 24 h 轨迹，300 个物理班，1,200 个两小时窗，200 次交班。",
+      "pairing": "每条轨迹一个新环境种子。第 2、3 班分别与同轨迹第 1 班配对。",
+      "result": "100/100 条全程达标（Wilson 95% CI 96.3%–100.0%）。200/200 次交班边界两侧连续出料且紧邻品位相同。",
+      "use": "Results 6.7 连续运行补充证据。A 图九车无停工。",
+      "verification": "按独立轨迹计算区间。55,770 次派车；300 班物料守恒。两组整班达标 McNemar Holm p=1。",
+      "sources": [
+        "experiments/lagrangian_ppo_v1/reports/token_attention_001/business_graph_summary_009/variable_topology_training_001/frozen_policy_trial_001/continuous_three_shifts_001/batch_100_001/summary.json",
+        "experiments/lagrangian_ppo_v1/reports/token_attention_001/business_graph_summary_009/variable_topology_training_001/frozen_policy_trial_001/continuous_three_shifts_001/batch_100_001/summary.md",
+        "experiments/lagrangian_ppo_v1/reports/token_attention_001/business_graph_summary_009/variable_topology_training_001/frozen_policy_trial_001/continuous_three_shifts_001/batch_100_001/trajectories.json",
+        "experiments/lagrangian_ppo_v1/change_plans/token_attention_001/business_graph_summary_009/variable_topology_training_001/frozen_policy_trial_001/continuous_three_shifts_001/batch_100_001/protocol.md",
+        "experiments/lagrangian_ppo_v1/change_plans/token_attention_001/business_graph_summary_009/variable_topology_training_001/frozen_policy_trial_001/continuous_three_shifts_001/batch_100_001/run_index_seed_manifest.csv",
+        "experiments/lagrangian_ppo_v1/runs/site-layout-a-full-u32-continuous-100-20261203-001/shift_ledger.json"
+      ],
+      "source_ids": [
+        "S338",
+        "S339",
+        "S340",
+        "S341",
+        "S342",
+        "S343"
+      ]
     }
   ],
   "metrics": [
@@ -6592,6 +6621,69 @@
       "source": "experiments/lagrangian_ppo_v1/reports/token_attention_001/business_graph_summary_009/delayed_realization_001/projection_ablation_001/three_seeds_001/projection-s03/paired_evaluation.json",
       "source_id": "S330",
       "pointer": "rows[].ablation，按 held_out 筛选。成本由 source_reports 逐 run 取 physical.combined_cost"
+    },
+    {
+      "evidence_id": "T09",
+      "model": "BG128 Full s02/u32",
+      "seed": "s02",
+      "scenario": "A 图连续 24 h · 第 1 班",
+      "n": 100,
+      "complete": 100,
+      "fourwindows": 100,
+      "ore_met": 100,
+      "waste_met": 100,
+      "cost": null,
+      "wait": 96484.0990771795,
+      "ore_tons": 19442.27019707643,
+      "waste_tons": 6083.649999999999,
+      "panel": "100 条独立轨迹（班次序号切片）",
+      "run_first": null,
+      "run_last": null,
+      "source": "experiments/lagrangian_ppo_v1/reports/token_attention_001/business_graph_summary_009/variable_topology_training_001/frozen_policy_trial_001/continuous_three_shifts_001/batch_100_001/summary.json",
+      "source_id": "S338",
+      "pointer": "shifts[ordinal=1]，班号按 S342 每隔 3 个 run 选取"
+    },
+    {
+      "evidence_id": "T09",
+      "model": "BG128 Full s02/u32",
+      "seed": "s02",
+      "scenario": "A 图连续 24 h · 第 2 班",
+      "n": 100,
+      "complete": 100,
+      "fourwindows": 100,
+      "ore_met": 100,
+      "waste_met": 100,
+      "cost": null,
+      "wait": 100497.1560036295,
+      "ore_tons": 20000.00000019612,
+      "waste_tons": 6091.800000000007,
+      "panel": "100 条独立轨迹（班次序号切片）",
+      "run_first": null,
+      "run_last": null,
+      "source": "experiments/lagrangian_ppo_v1/reports/token_attention_001/business_graph_summary_009/variable_topology_training_001/frozen_policy_trial_001/continuous_three_shifts_001/batch_100_001/summary.json",
+      "source_id": "S338",
+      "pointer": "shifts[ordinal=2]，班号按 S342 每隔 3 个 run 选取"
+    },
+    {
+      "evidence_id": "T09",
+      "model": "BG128 Full s02/u32",
+      "seed": "s02",
+      "scenario": "A 图连续 24 h · 第 3 班",
+      "n": 100,
+      "complete": 100,
+      "fourwindows": 100,
+      "ore_met": 100,
+      "waste_met": 100,
+      "cost": null,
+      "wait": 100549.72561765605,
+      "ore_tons": 20000.000000521333,
+      "waste_tons": 6082.130000000011,
+      "panel": "100 条独立轨迹（班次序号切片）",
+      "run_first": null,
+      "run_last": null,
+      "source": "experiments/lagrangian_ppo_v1/reports/token_attention_001/business_graph_summary_009/variable_topology_training_001/frozen_policy_trial_001/continuous_three_shifts_001/batch_100_001/summary.json",
+      "source_id": "S338",
+      "pointer": "shifts[ordinal=3]，班号按 S342 每隔 3 个 run 选取"
     }
   ],
   "sources": [
@@ -10399,6 +10491,72 @@
       ],
       "proof": "2026-11-30 原件 SHA256 已核对",
       "copy": "02_消融实验/方法与实现/delayed_realization_001/projection_ablation_001/three_seeds_001/reporting_001/render_results.py"
+    },
+    {
+      "id": "S338",
+      "source": "experiments/lagrangian_ppo_v1/reports/token_attention_001/business_graph_summary_009/variable_topology_training_001/frozen_policy_trial_001/continuous_three_shifts_001/batch_100_001/summary.json",
+      "sha256": "0a4730fc27b4cfc23186c83655aecae348f61bbe200b154867a8b77fa544925e",
+      "bytes": 3163,
+      "evidence_ids": [
+        "T09"
+      ],
+      "proof": "2026-12-03 原件 SHA256 已核对",
+      "copy": "04_泛化与鲁棒性/封存摘要/variable_topology_training_001/frozen_policy_trial_001/continuous_three_shifts_001/batch_100_001/summary.json"
+    },
+    {
+      "id": "S339",
+      "source": "experiments/lagrangian_ppo_v1/reports/token_attention_001/business_graph_summary_009/variable_topology_training_001/frozen_policy_trial_001/continuous_three_shifts_001/batch_100_001/summary.md",
+      "sha256": "b598d56eb80ed0d9599ec4c6b539781c29681073d147190f6b330794890f5ae0",
+      "bytes": 949,
+      "evidence_ids": [
+        "T09"
+      ],
+      "proof": "2026-12-03 原件 SHA256 已核对",
+      "copy": "04_泛化与鲁棒性/封存摘要/variable_topology_training_001/frozen_policy_trial_001/continuous_three_shifts_001/batch_100_001/summary.md"
+    },
+    {
+      "id": "S340",
+      "source": "experiments/lagrangian_ppo_v1/reports/token_attention_001/business_graph_summary_009/variable_topology_training_001/frozen_policy_trial_001/continuous_three_shifts_001/batch_100_001/trajectories.json",
+      "sha256": "adbca576cf27105685471bc21802bc4c12d101244cf7eb77b4f1253ee2b75925",
+      "bytes": 355808,
+      "evidence_ids": [
+        "T09"
+      ],
+      "proof": "2026-12-03 原件 SHA256 已核对",
+      "copy": "04_泛化与鲁棒性/封存摘要/variable_topology_training_001/frozen_policy_trial_001/continuous_three_shifts_001/batch_100_001/trajectories.json"
+    },
+    {
+      "id": "S341",
+      "source": "experiments/lagrangian_ppo_v1/change_plans/token_attention_001/business_graph_summary_009/variable_topology_training_001/frozen_policy_trial_001/continuous_three_shifts_001/batch_100_001/protocol.md",
+      "sha256": "203e27b78055dd527d368c35d4348c6d9cf76e5e290a2a1c776ea68d87697a8a",
+      "bytes": 1473,
+      "evidence_ids": [
+        "T09"
+      ],
+      "proof": "2026-12-03 原件 SHA256 已核对",
+      "copy": "04_泛化与鲁棒性/方法与实现/variable_topology_training_001/frozen_policy_trial_001/continuous_three_shifts_001/batch_100_001/protocol.md"
+    },
+    {
+      "id": "S342",
+      "source": "experiments/lagrangian_ppo_v1/change_plans/token_attention_001/business_graph_summary_009/variable_topology_training_001/frozen_policy_trial_001/continuous_three_shifts_001/batch_100_001/run_index_seed_manifest.csv",
+      "sha256": "a14e847ed9a2767495ed74fa7f5a2ca732b61173efa13e1e72cc674449b96937",
+      "bytes": 137130,
+      "evidence_ids": [
+        "T09"
+      ],
+      "proof": "2026-12-03 原件 SHA256 已核对",
+      "copy": "04_泛化与鲁棒性/方法与实现/variable_topology_training_001/frozen_policy_trial_001/continuous_three_shifts_001/batch_100_001/run_index_seed_manifest.csv"
+    },
+    {
+      "id": "S343",
+      "source": "experiments/lagrangian_ppo_v1/runs/site-layout-a-full-u32-continuous-100-20261203-001/shift_ledger.json",
+      "sha256": "5c216a5197f4bbe9d7a9514da35bdd712689d831691186b331c6d3ed64a57a58",
+      "bytes": 145889,
+      "evidence_ids": [
+        "T09"
+      ],
+      "proof": "2026-12-03 原件 SHA256 已核对",
+      "copy": ""
     }
   ],
   "audit": {
@@ -10960,7 +11118,7 @@
       }
     ],
     "as_of_original": "2026-11-24",
-    "as_of_increment": "2026-11-30",
+    "as_of_increment": "2026-12-03",
     "prior_source_revisions": [
       {
         "id": "S007",
@@ -10976,7 +11134,7 @@
       }
     ],
     "previous_snapshot": "experiments/lagrangian_ppo_v1/reports/token_attention_001/business_graph_summary_009/paper_review_20261124/stage1_evidence_001/paper_snapshot_20261124.zip",
-    "incremental_method": "2026-11-28 对新增结果、登记状态、工况配对和轻量训练摘要复核，仅登记表内来源的指纹；旧版逐文件字节核验的统计保持 2026-11-24 口径。 2026-11-30 核验分窗投影消融三日程、4,200 个评测 run 和 5,000 次槽重采样。",
+    "incremental_method": "2026-11-28 对新增结果、登记状态、工况配对和轻量训练摘要复核，仅登记表内来源的指纹；旧版逐文件字节核验的统计保持 2026-11-24 口径。 2026-11-30 核验分窗投影消融三日程、4,200 个评测 run 和 5,000 次槽重采样。 2026-12-03 按 100 条轨迹核对 300 班的回执、守恒和 200 次交班。",
     "supplementary_analysis": {
       "M25": {
         "training_schedules": 5,
@@ -11013,6 +11171,107 @@
         "new_training_shifts": 3072,
         "new_evaluation_shifts": 2100,
         "historical_full_evaluation_shifts": 2100
+      },
+      "T09": {
+        "independent_trajectories": 100,
+        "unique_physical_shifts": 300,
+        "windows": 1200,
+        "boundaries": 200,
+        "trajectory_joint": {
+          "ci95": [
+            0.9630065017930143,
+            1
+          ],
+          "n": 100,
+          "rate": 1.0,
+          "success": 100
+        },
+        "both_boundaries_continuous": {
+          "ci95": [
+            0.9630065017930143,
+            1
+          ],
+          "n": 100,
+          "rate": 1.0,
+          "success": 100
+        },
+        "paired_to_first": [
+          {
+            "differences": {
+              "grade_pct": {
+                "ci95": [
+                  -0.011807687097383692,
+                  0.019249541387376497
+                ],
+                "mean": 0.003720927144996402
+              },
+              "ore_tons": {
+                "ci95": [
+                  548.594094776644,
+                  566.8655114627405
+                ],
+                "mean": 557.7298031196923
+              },
+              "wait_truck_hours": {
+                "ci95": [
+                  1.0608103224164795,
+                  1.1686657478335245
+                ],
+                "mean": 1.114738035125002
+              },
+              "waste_tons": {
+                "ci95": [
+                  -5.248466417395875,
+                  21.54846641741279
+                ],
+                "mean": 8.150000000008458
+              }
+            },
+            "gains": 0,
+            "losses": 0,
+            "ordinal": 2,
+            "p": 1.0,
+            "p_holm": 1.0
+          },
+          {
+            "differences": {
+              "grade_pct": {
+                "ci95": [
+                  -0.018823101833578295,
+                  0.008947559630419225
+                ],
+                "mean": -0.004937771101579535
+              },
+              "ore_tons": {
+                "ci95": [
+                  548.5940951016223,
+                  566.8655117881922
+                ],
+                "mean": 557.7298034449072
+              },
+              "wait_truck_hours": {
+                "ci95": [
+                  1.0783019021627285,
+                  1.1803795092131322
+                ],
+                "mean": 1.1293407056879303
+              },
+              "waste_tons": {
+                "ci95": [
+                  -16.695878391664383,
+                  13.655878391690123
+                ],
+                "mean": -1.5199999999871308
+              }
+            },
+            "gains": 0,
+            "losses": 0,
+            "ordinal": 3,
+            "p": 1.0,
+            "p_holm": 1.0
+          }
+        ],
+        "source_id": "S338"
       }
     }
   },
@@ -11587,6 +11846,52 @@
       },
       "source_id": "S330",
       "result": "按实际破碎记录逐窗和逐班复算"
+    },
+    {
+      "record_id": "T09-boundary-8h",
+      "evidence_id": "T09",
+      "model": "BG128 Full s02/u32",
+      "seed": "s02",
+      "scenario": "A 图 · 第 8 小时换班",
+      "n": 100,
+      "source": "experiments/lagrangian_ppo_v1/reports/token_attention_001/business_graph_summary_009/variable_topology_training_001/frozen_policy_trial_001/continuous_three_shifts_001/batch_100_001/summary.json",
+      "source_id": "S338",
+      "result": "交班快照逐项一致；配对时刻前后实际出料片段。",
+      "metrics": {
+        "fifo_nonempty_boundaries": 100,
+        "immediate_flow_boundaries": 100,
+        "same_outlet_grade_boundaries": 100
+      }
+    },
+    {
+      "record_id": "T09-boundary-16h",
+      "evidence_id": "T09",
+      "model": "BG128 Full s02/u32",
+      "seed": "s02",
+      "scenario": "A 图 · 第 16 小时换班",
+      "n": 100,
+      "source": "experiments/lagrangian_ppo_v1/reports/token_attention_001/business_graph_summary_009/variable_topology_training_001/frozen_policy_trial_001/continuous_three_shifts_001/batch_100_001/summary.json",
+      "source_id": "S338",
+      "result": "交班快照逐项一致；配对时刻前后实际出料片段。",
+      "metrics": {
+        "fifo_nonempty_boundaries": 100,
+        "immediate_flow_boundaries": 100,
+        "same_outlet_grade_boundaries": 100
+      }
+    },
+    {
+      "record_id": "T09-trajectory-both-boundaries",
+      "evidence_id": "T09",
+      "model": "BG128 Full s02/u32",
+      "seed": "s02",
+      "scenario": "A 图 · 两次交班",
+      "n": 100,
+      "source": "experiments/lagrangian_ppo_v1/reports/token_attention_001/business_graph_summary_009/variable_topology_training_001/frozen_policy_trial_001/continuous_three_shifts_001/batch_100_001/summary.json",
+      "source_id": "S338",
+      "result": "每条 24 小时轨迹须在两个交班时点均连续出料且紧邻品位一致。",
+      "metrics": {
+        "both_boundaries_continuous_trajectories": 100
+      }
     }
   ]
 }

@@ -15,3 +15,9 @@
 - T05 从动态 u9 在 B 图微调。入选 u2 在相同历史 B50 种子上完成 47/50，25 个槽从失败变为成功，0 个槽反向变化。[训练、验证选模和同槽复测](封存摘要/variable_topology_training_001/frozen_policy_trial_001/b_finetune_001/finetune_report.md)
 - T06–T07 使用冻结 Full s02/u32。先核对同种子停工前的派车与物料轨迹，再让三种策略在 30 个新槽各跑 0、30、60 分钟停工，共 270 班。[单槽配对](封存摘要/variable_topology_training_001/frozen_policy_trial_001/a_full_u32_high_grade_outage_001/same_seed_control_001/summary.md) · [停工强度配对](封存摘要/variable_topology_training_001/frozen_policy_trial_001/a_full_u32_high_grade_outage_001/paired_severity_001/summary.md)
 - A04 对应另行登记的车辆退场现场演示，回执状态 UNKNOWN，完整班数为 0。车队正式独立测试的分母仍为 36 个四方配对槽。
+
+## T09 连续 24 小时运行
+
+A 图九车无停工，冻结 Full s02/u32。100 条独立轨迹各连续运行三班，100/100 全程达标，200/200 次交班紧邻出料品位一致。
+
+[统计与配对结果](../08_论文写作数据/连续三班_写作数据.md) · [封存回执摘要](封存摘要/variable_topology_training_001/frozen_policy_trial_001/continuous_three_shifts_001/batch_100_001/summary.md)

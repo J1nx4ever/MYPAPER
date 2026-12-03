@@ -388,3 +388,5 @@ category	source	reason
 05_机制与仿真核验	summary/interpretability_eval/figures/Fig5.png	已有解释性图的原件。
 05_机制与仿真核验	summary/interpretability_eval/figures/Fig6.pdf	已有解释性图的原件。
 05_机制与仿真核验	summary/interpretability_eval/figures/Fig6.png	已有解释性图的原件。
+04_泛化与鲁棒性	experiments/lagrangian_ppo_v1/runs/site-layout-a-full-u32-continuous-100-20261203-001	T09 原生运行目录，100 条独立轨迹、300 个班次。
+04_泛化与鲁棒性	experiments/lagrangian_ppo_v1/change_plans/token_attention_001/business_graph_summary_009/variable_topology_training_001/frozen_policy_trial_001/continuous_three_shifts_001/batch_100_001/configs	T09 的 100 份配置及 SHA256。
